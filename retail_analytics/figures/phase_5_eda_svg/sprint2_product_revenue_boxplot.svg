@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="36.0" y="42.0" font-size="24" fill="#111827" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">Sprint 2 - Product Revenue Boxplot by ABC Class</text>
+<text x="36.0" y="68.0" font-size="13" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">Distribution of product revenue across ABC classes</text>
+<line x1="90" y1="565" x2="1040" y2="565" stroke="#D1D5DB"/>
+<line x1="90" y1="105" x2="90" y2="565" stroke="#D1D5DB"/>
+<line x1="90" y1="565.0" x2="1040" y2="565.0" stroke="#EEF2F7"/>
+<text x="82.0" y="569.0" font-size="11" fill="#6B7280" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">0</text>
+<line x1="90" y1="450.0" x2="1040" y2="450.0" stroke="#EEF2F7"/>
+<text x="82.0" y="454.0" font-size="11" fill="#6B7280" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">125,000</text>
+<line x1="90" y1="335.0" x2="1040" y2="335.0" stroke="#EEF2F7"/>
+<text x="82.0" y="339.0" font-size="11" fill="#6B7280" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">250,000</text>
+<line x1="90" y1="220.0" x2="1040" y2="220.0" stroke="#EEF2F7"/>
+<text x="82.0" y="224.0" font-size="11" fill="#6B7280" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">375,000</text>
+<line x1="90" y1="105.0" x2="1040" y2="105.0" stroke="#EEF2F7"/>
+<text x="82.0" y="109.0" font-size="11" fill="#6B7280" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">500,000</text>
+<text x="90.0" y="93.0" font-size="12" fill="#6B7280" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">Product revenue</text>
+<line x1="248.3" y1="108.7" x2="248.3" y2="245.9" stroke="#2F6F9F" stroke-width="2"/>
+<rect x="203.3" y="163.3" width="90.0" height="60.6" fill="#2F6F9F" opacity="0.35" stroke="#2F6F9F"/>
+<line x1="203.3" y1="197.3" x2="293.3" y2="197.3" stroke="#2F6F9F" stroke-width="3"/>
+<text x="248.3" y="589.0" font-size="11" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-25.0 248.3 589.0)">A</text>
+<line x1="565.0" y1="253.0" x2="565.0" y2="291.3" stroke="#D9822B" stroke-width="2"/>
+<rect x="520.0" y="259.4" width="90.0" height="19.6" fill="#D9822B" opacity="0.35" stroke="#D9822B"/>
+<line x1="520.0" y1="268.1" x2="610.0" y2="268.1" stroke="#D9822B" stroke-width="3"/>
+<text x="565.0" y="589.0" font-size="11" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-25.0 565.0 589.0)">B</text>
+<line x1="881.7" y1="296.1" x2="881.7" y2="355.4" stroke="#4F8A5B" stroke-width="2"/>
+<rect x="836.7" y="301.2" width="90.0" height="23.7" fill="#4F8A5B" opacity="0.35" stroke="#4F8A5B"/>
+<line x1="836.7" y1="310.2" x2="926.7" y2="310.2" stroke="#4F8A5B" stroke-width="3"/>
+<text x="881.7" y="589.0" font-size="11" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-25.0 881.7 589.0)">C</text>
+<text x="36.0" y="628.0" font-size="11" fill="#6B7280" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">Phase 5 Python EDA | Generated from CSV source data</text>
+</svg>

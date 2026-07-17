@@ -1,0 +1,4 @@
+model,model_type,target,train_rows,test_rows,r2,adjusted_r2,rmse,mae,positive_rate_train,threshold_used,accuracy,precision,recall,f1,auc,true_positive,false_positive,true_negative,false_negative
+Order Revenue Driver Model,Multiple Linear Regression,gross_revenue,96000,24000,0.9120130560413405,0.9119873846255473,3252.0191006229056,2250.847398229688,,,,,,,,,,,
+Customer CLV Driver Model,Multiple Linear Regression,customer_payment_revenue,39909,9977,0.7551706989580228,0.7550479282725139,14131.143814357367,11072.192527096784,,,,,,,,,,,
+Return Probability Model,Logistic Regression,returned,96000,24000,,,,,0.04804166666666667,0.5201444793563906,0.9105833333333333,0.06014362657091562,0.057461406518010294,0.0587719298245614,0.5012506176654806,67.0,1047.0,21787.0,1099.0

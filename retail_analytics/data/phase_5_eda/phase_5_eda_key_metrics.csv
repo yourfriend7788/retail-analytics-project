@@ -1,0 +1,13 @@
+sprint,metric,value,note
+Sprint 1,Payment Revenue,3018080810.0,Collected order-level revenue
+Sprint 1,Gross Revenue,3827746136.0,Item-level gross revenue
+Sprint 1,Total Orders,300000.0,
+Sprint 2,Sold Products,10000.0,
+Sprint 2,A-Class Products,7505.0,Products before 80% cumulative revenue threshold
+Sprint 3,Active Customers,49886.0,
+Sprint 3,Average Historical CLV,60499.55518582368,
+Sprint 4,Late Shipment Rate,0.33285,
+Sprint 4,Item-Level Return Rate,0.048751666666666665,
+Sprint 4,Total Refund Amount,75962300.0,
+Sprint 5,Promotion Usage Rate,1.0,No non-promotion baseline in current data
+Sprint 5,Used Promotions,50.0,

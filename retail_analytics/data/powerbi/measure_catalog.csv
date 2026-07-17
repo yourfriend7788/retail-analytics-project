@@ -1,0 +1,28 @@
+measure_group,measure_name,dax,page,business_definition,owner,decision_use,notes
+Executive,Payment Revenue,"SUM(FactOrders[payment_amount])",1,Collected order-level revenue,Executive Team,Monitor actual collected sales value,Collected order-level revenue
+Executive,Gross Revenue,"SUM(FactOrderItems[gross_revenue])",1,Item-level merchandise sales value,Executive Team / Merchandise Manager,Separate product sales value from collected revenue,Item-level merchandise revenue
+Executive,Total Orders,"DISTINCTCOUNT(FactOrders[order_id])",1,Distinct order volume,Executive Team,Monitor business scale and transaction activity,Order volume
+Executive,Payment AOV,"DIVIDE([Payment Revenue], [Total Orders])",1,Average collected revenue per order,Executive Team,Track order value from a cash collection perspective,Average collected revenue per order
+Executive,Gross AOV,"DIVIDE([Gross Revenue], [Orders with Items])",1,Average item-level merchandise value per order with items,Executive Team / Merchandise Manager,Compare product-line value with collected revenue,Average item-level order value
+Executive,Orders with Items,"DISTINCTCOUNT(FactOrderItems[order_id])",1,Orders that have item-level records,BI Analyst,Validate gross revenue coverage and item-level order base,Orders with item records
+Executive,Active Customers,"DISTINCTCOUNT(FactOrders[customer_id])",1,Customers with at least one order,Executive Team / CRM Team,Monitor active customer base,Customers with at least one order
+Executive,Late Shipments,"CALCULATE(COUNTROWS(FactOrders), FactOrders[shipment_status] = ""late"")",1,Orders or shipments marked late,Operations Manager,Track fulfilment exception volume,Late shipment count
+Executive,Late Shipment Rate,"DIVIDE([Late Shipments], [Total Orders])",1,Share of orders or shipments marked late,Operations Manager,Monitor service risk and fulfilment reliability,Late shipment share
+Merchandise,Total Quantity Sold,"SUM(FactOrderItems[qty])",2,Total units sold,Merchandise Manager,Separate volume-driven products from value-driven products,Units sold
+Merchandise,Sold Products,"DISTINCTCOUNT(FactOrderItems[product_id])",2,Distinct products sold,Merchandise Manager,Monitor product coverage and assortment breadth,Product coverage
+Merchandise,Average Selling Price,"DIVIDE([Gross Revenue], [Total Quantity Sold])",2,Realized gross revenue per unit sold,Merchandise Manager,Compare price-led and volume-led product performance,Realized price per unit
+Merchandise,Category Revenue Share,"DIVIDE([Gross Revenue], CALCULATE([Gross Revenue], ALL(DimProduct[category_name])))",2,Category share of gross merchandise revenue,Merchandise Manager,Monitor category concentration and portfolio risk,Category mix share
+Merchandise,Supplier Revenue Share,"DIVIDE([Gross Revenue], CALCULATE([Gross Revenue], ALL(DimProduct[supplier_id])))",2,Supplier share of gross merchandise revenue,Merchandise Manager,Review supplier concentration and negotiation priority,Supplier mix share
+Customer,Historical CLV,"DIVIDE([Payment Revenue], [Active Customers])",3,Historical collected revenue per active customer,CRM Team,Monitor observed customer value,Historical customer value
+Customer,Orders per Customer,"DIVIDE([Total Orders], [Active Customers])",3,Average order frequency per active customer,CRM Team,Track engagement and repeat behaviour,Order frequency
+Customer,Repeat Customers,"COUNTROWS(FILTER(VALUES(FactOrders[customer_id]), CALCULATE(COUNTROWS(FactOrders)) > 1))",3,Customers with more than one order,CRM Team,Identify repeat customer base,Customers with more than one order
+Customer,Repeat Purchase Rate,"DIVIDE([Repeat Customers], [Active Customers])",3,Share of active customers with more than one order,CRM Team,Measure retention and repeat behaviour,Repeat customer share
+Operations,Returned Items,"CALCULATE(COUNTROWS(FactOrderItems), FactOrderItems[returned_flag] = 1)",4,Returned item-line count,Operations Manager,Track item-level return volume,Returned line count
+Operations,Return Rate,"DIVIDE([Returned Items], COUNTROWS(FactOrderItems))",4,Returned item lines divided by total item lines,Operations Manager,Monitor return risk by product category and store,Item-level return rate
+Operations,Total Refund Amount,"SUM(FactOrderItems[refund_amount])",4,Total refund exposure,Operations Manager / Finance Team,Quantify financial exposure from returns,Refund exposure
+Operations,Shipment Count,"COUNTROWS(FactOrders)",4,Shipment or order fulfilment volume,Operations Manager,Monitor fulfilment workload,Shipment volume
+Marketing,Promotion Orders,"CALCULATE(DISTINCTCOUNT(FactOrders[order_id]), FactOrders[promotion_flag] = 1)",5,Orders linked to a promotion,Marketing Manager,Measure promotion coverage,Orders with promotion
+Marketing,Promotion Usage Rate,"DIVIDE([Promotion Orders], [Total Orders])",5,Promotion orders divided by total orders,Marketing Manager,Check whether a valid non-promotion baseline exists,Promotion coverage
+Marketing,Promotion Revenue,"CALCULATE([Payment Revenue], FactOrders[promotion_flag] = 1)",5,Payment revenue from promoted orders,Marketing Manager,Report promotion revenue without claiming causal uplift,Revenue from promoted orders
+Marketing,Promotion AOV,"DIVIDE([Promotion Revenue], [Promotion Orders])",5,Average payment revenue for promoted orders,Marketing Manager,Monitor promoted order value,Average value of promoted orders
+Marketing,Promotion Return Rate,"DIVIDE(CALCULATE([Returned Items], FactOrderItems[promotion_flag] = 1), CALCULATE(COUNTROWS(FactOrderItems), FactOrderItems[promotion_flag] = 1))",5,Return rate for promoted item lines,Marketing Manager / Operations Manager,Evaluate promotion quality with return risk included,Return risk for promoted orders

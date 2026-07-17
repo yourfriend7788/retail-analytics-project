@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="36.0" y="42.0" font-size="24" fill="#111827" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">Sprint 5 - Promotion Return Rate</text>
+<text x="36.0" y="68.0" font-size="13" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">Top promotions by item-level return rate</text>
+<line x1="230" y1="105" x2="230" y2="590" stroke="#D1D5DB"/>
+<line x1="230" y1="590" x2="1020" y2="590" stroke="#D1D5DB"/>
+<text x="218.0" y="134.1" font-size="12" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">4</text>
+<rect x="230" y="113.7" width="417.7" height="28.1" fill="#B44B4B" rx="3"/>
+<text x="655.7" y="134.1" font-size="11" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">5.29</text>
+<text x="218.0" y="182.6" font-size="12" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">13</text>
+<rect x="230" y="162.2" width="410.9" height="28.1" fill="#B44B4B" rx="3"/>
+<text x="648.9" y="182.6" font-size="11" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">5.20</text>
+<text x="218.0" y="231.1" font-size="12" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">33</text>
+<rect x="230" y="210.7" width="409.4" height="28.1" fill="#B44B4B" rx="3"/>
+<text x="647.4" y="231.1" font-size="11" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">5.18</text>
+<text x="218.0" y="279.6" font-size="12" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">43</text>
+<rect x="230" y="259.2" width="408.7" height="28.1" fill="#B44B4B" rx="3"/>
+<text x="646.7" y="279.6" font-size="11" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">5.17</text>
+<text x="218.0" y="328.1" font-size="12" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">29</text>
+<rect x="230" y="307.7" width="405.5" height="28.1" fill="#B44B4B" rx="3"/>
+<text x="643.5" y="328.1" font-size="11" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">5.13</text>
+<text x="218.0" y="376.6" font-size="12" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">44</text>
+<rect x="230" y="356.2" width="405.1" height="28.1" fill="#B44B4B" rx="3"/>
+<text x="643.1" y="376.6" font-size="11" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">5.13</text>
+<text x="218.0" y="425.1" font-size="12" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">35</text>
+<rect x="230" y="404.7" width="404.5" height="28.1" fill="#B44B4B" rx="3"/>
+<text x="642.5" y="425.1" font-size="11" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">5.12</text>
+<text x="218.0" y="473.6" font-size="12" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">5</text>
+<rect x="230" y="453.2" width="402.1" height="28.1" fill="#B44B4B" rx="3"/>
+<text x="640.1" y="473.6" font-size="11" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">5.09</text>
+<text x="218.0" y="522.1" font-size="12" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">16</text>
+<rect x="230" y="501.7" width="397.3" height="28.1" fill="#B44B4B" rx="3"/>
+<text x="635.3" y="522.1" font-size="11" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">5.03</text>
+<text x="218.0" y="570.6" font-size="12" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">20</text>
+<rect x="230" y="550.2" width="396.1" height="28.1" fill="#B44B4B" rx="3"/>
+<text x="634.1" y="570.6" font-size="11" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">5.01</text>
+<text x="36.0" y="628.0" font-size="11" fill="#6B7280" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">Phase 5 Python EDA | Generated from CSV source data</text>
+</svg>

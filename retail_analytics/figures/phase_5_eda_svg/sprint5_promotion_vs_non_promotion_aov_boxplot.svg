@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="36.0" y="42.0" font-size="24" fill="#111827" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">Sprint 5 - Promotion vs Non-Promotion AOV</text>
+<text x="36.0" y="68.0" font-size="13" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">No non-promotion comparison group is available in the current dataset</text>
+<rect x="80" y="130" width="940" height="340" rx="8" fill="#F9FAFB" stroke="#D1D5DB"/>
+<text x="110.0" y="175.0" font-size="22" fill="#111827" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">Data Support Note</text>
+<text x="120.0" y="220.0" font-size="16" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">- Every order has a promotion_id.</text>
+<text x="120.0" y="254.0" font-size="16" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">- Non-promotion orders = 0.</text>
+<text x="120.0" y="288.0" font-size="16" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">- Promotion uplift cannot be proven with this dataset alone.</text>
+<text x="120.0" y="322.0" font-size="16" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">- Use this sprint as promotion performance reporting, not causal impact analysis.</text>
+<text x="36.0" y="628.0" font-size="11" fill="#6B7280" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">Phase 5 Python EDA | Generated from CSV source data</text>
+</svg>

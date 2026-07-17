@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="36.0" y="42.0" font-size="24" fill="#111827" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">Sprint 4 - Category Return Rate</text>
+<text x="36.0" y="68.0" font-size="13" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">Top categories by item-level return rate</text>
+<line x1="230" y1="105" x2="230" y2="590" stroke="#D1D5DB"/>
+<line x1="230" y1="590" x2="1020" y2="590" stroke="#D1D5DB"/>
+<text x="218.0" y="134.1" font-size="12" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">Cat_11</text>
+<rect x="230" y="113.7" width="415.6" height="28.1" fill="#B44B4B" rx="3"/>
+<text x="653.6" y="134.1" font-size="11" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">5.26</text>
+<text x="218.0" y="182.6" font-size="12" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">Cat_14</text>
+<rect x="230" y="162.2" width="405.0" height="28.1" fill="#B44B4B" rx="3"/>
+<text x="643.0" y="182.6" font-size="11" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">5.13</text>
+<text x="218.0" y="231.1" font-size="12" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">Cat_26</text>
+<rect x="230" y="210.7" width="400.1" height="28.1" fill="#B44B4B" rx="3"/>
+<text x="638.1" y="231.1" font-size="11" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">5.06</text>
+<text x="218.0" y="279.6" font-size="12" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">Cat_16</text>
+<rect x="230" y="259.2" width="397.3" height="28.1" fill="#B44B4B" rx="3"/>
+<text x="635.3" y="279.6" font-size="11" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">5.03</text>
+<text x="218.0" y="328.1" font-size="12" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">Cat_24</text>
+<rect x="230" y="307.7" width="396.9" height="28.1" fill="#B44B4B" rx="3"/>
+<text x="634.9" y="328.1" font-size="11" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">5.02</text>
+<text x="218.0" y="376.6" font-size="12" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">Cat_21</text>
+<rect x="230" y="356.2" width="396.8" height="28.1" fill="#B44B4B" rx="3"/>
+<text x="634.8" y="376.6" font-size="11" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">5.02</text>
+<text x="218.0" y="425.1" font-size="12" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">Cat_7</text>
+<rect x="230" y="404.7" width="395.0" height="28.1" fill="#B44B4B" rx="3"/>
+<text x="633.0" y="425.1" font-size="11" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">5.00</text>
+<text x="218.0" y="473.6" font-size="12" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">Cat_8</text>
+<rect x="230" y="453.2" width="394.1" height="28.1" fill="#B44B4B" rx="3"/>
+<text x="632.1" y="473.6" font-size="11" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">4.99</text>
+<text x="218.0" y="522.1" font-size="12" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">Cat_19</text>
+<rect x="230" y="501.7" width="393.8" height="28.1" fill="#B44B4B" rx="3"/>
+<text x="631.8" y="522.1" font-size="11" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">4.98</text>
+<text x="218.0" y="570.6" font-size="12" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">Cat_10</text>
+<rect x="230" y="550.2" width="393.2" height="28.1" fill="#B44B4B" rx="3"/>
+<text x="631.2" y="570.6" font-size="11" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">4.98</text>
+<text x="36.0" y="628.0" font-size="11" fill="#6B7280" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">Phase 5 Python EDA | Generated from CSV source data</text>
+</svg>

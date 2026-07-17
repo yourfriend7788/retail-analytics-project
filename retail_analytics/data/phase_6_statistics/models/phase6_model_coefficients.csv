@@ -1,0 +1,30 @@
+model,feature,coefficient,coefficient_type
+Order Revenue Driver Model,intercept,14802.855388895923,intercept
+Order Revenue Driver Model,total_quantity,9157.01259520669,standardized_feature_units
+Order Revenue Driver Model,avg_item_price,4939.4873657160115,standardized_feature_units
+Order Revenue Driver Model,line_count,-14.725391201143442,standardized_feature_units
+Order Revenue Driver Model,discount,-1.3284964041279579,standardized_feature_units
+Order Revenue Driver Model,store_city_Pune,1.0479091197300376,standardized_feature_units
+Order Revenue Driver Model,store_city_Delhi,-9.45532911094754,standardized_feature_units
+Order Revenue Driver Model,store_city_Bangalore,4.619102756250249,standardized_feature_units
+Customer CLV Driver Model,intercept,60514.961217012016,intercept
+Customer CLV Driver Model,order_count,24531.00681946473,standardized_feature_units
+Customer CLV Driver Model,customer_lifetime_days,-84.22267522197976,standardized_feature_units
+Customer CLV Driver Model,city_Pune,-45.91628367650287,standardized_feature_units
+Customer CLV Driver Model,city_Bangalore,31.371863669243282,standardized_feature_units
+Customer CLV Driver Model,city_Delhi,71.72204451067157,standardized_feature_units
+Return Probability Model,intercept,-0.001197131900402896,intercept
+Return Probability Model,qty,-0.00922001346798438,log_odds_standardized_feature_units
+Return Probability Model,price,-0.016582673474159936,log_odds_standardized_feature_units
+Return Probability Model,discount,-0.015497168634941818,log_odds_standardized_feature_units
+Return Probability Model,gross_revenue,0.009836500797021752,log_odds_standardized_feature_units
+Return Probability Model,category_name_Cat_3,-0.030480508684118383,log_odds_standardized_feature_units
+Return Probability Model,category_name_Cat_5,0.0119842602795663,log_odds_standardized_feature_units
+Return Probability Model,category_name_Cat_26,0.021340031666446078,log_odds_standardized_feature_units
+Return Probability Model,category_name_Cat_8,-0.007899018136074062,log_odds_standardized_feature_units
+Return Probability Model,category_name_Cat_28,0.009790052374504803,log_odds_standardized_feature_units
+Return Probability Model,category_name_Cat_9,-0.001631633134850293,log_odds_standardized_feature_units
+Return Probability Model,category_name_Cat_16,0.008221731860396547,log_odds_standardized_feature_units
+Return Probability Model,store_city_Pune,-0.009284441244971365,log_odds_standardized_feature_units
+Return Probability Model,store_city_Bangalore,0.004762874087263244,log_odds_standardized_feature_units
+Return Probability Model,store_city_Delhi,-0.020304197696843773,log_odds_standardized_feature_units

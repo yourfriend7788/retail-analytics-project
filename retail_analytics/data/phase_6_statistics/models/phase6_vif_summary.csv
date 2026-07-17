@@ -1,0 +1,13 @@
+model,feature,vif
+Order Revenue Driver Model,total_quantity,4.4295887515661665
+Order Revenue Driver Model,avg_item_price,1.000049212499117
+Order Revenue Driver Model,line_count,4.42964479354523
+Order Revenue Driver Model,discount,1.0000809423695731
+Order Revenue Driver Model,store_city_Pune,1.3676995135973695
+Order Revenue Driver Model,store_city_Delhi,1.3282049146900743
+Order Revenue Driver Model,store_city_Bangalore,1.3245385401426713
+Customer CLV Driver Model,order_count,1.4657494525369983
+Customer CLV Driver Model,customer_lifetime_days,1.4657347505190221
+Customer CLV Driver Model,city_Pune,1.4910913576455576
+Customer CLV Driver Model,city_Bangalore,1.4895010409812854
+Customer CLV Driver Model,city_Delhi,1.488705378852189

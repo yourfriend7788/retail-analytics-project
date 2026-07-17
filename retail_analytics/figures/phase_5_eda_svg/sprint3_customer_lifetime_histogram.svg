@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="36.0" y="42.0" font-size="24" fill="#111827" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">Sprint 3 - Customer Lifetime Histogram</text>
+<text x="36.0" y="68.0" font-size="13" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">Days between first and last observed order</text>
+<line x1="90" y1="545" x2="1040" y2="545" stroke="#D1D5DB"/>
+<line x1="90" y1="105" x2="90" y2="545" stroke="#D1D5DB"/>
+<line x1="90" y1="545.0" x2="1040" y2="545.0" stroke="#EEF2F7"/>
+<text x="82.0" y="549.0" font-size="11" fill="#6B7280" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">0</text>
+<line x1="90" y1="435.0" x2="1040" y2="435.0" stroke="#EEF2F7"/>
+<text x="82.0" y="439.0" font-size="11" fill="#6B7280" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">1,250</text>
+<line x1="90" y1="325.0" x2="1040" y2="325.0" stroke="#EEF2F7"/>
+<text x="82.0" y="329.0" font-size="11" fill="#6B7280" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">2,500</text>
+<line x1="90" y1="215.0" x2="1040" y2="215.0" stroke="#EEF2F7"/>
+<text x="82.0" y="219.0" font-size="11" fill="#6B7280" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">3,750</text>
+<line x1="90" y1="105.0" x2="1040" y2="105.0" stroke="#EEF2F7"/>
+<text x="82.0" y="109.0" font-size="11" fill="#6B7280" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">5,000</text>
+<rect x="90.0" y="466.8" width="23.9" height="78.2" fill="#D9822B" rx="2"/>
+<text x="102.0" y="460.8" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">889</text>
+<text x="102.0" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 102.0 565.0)">0k</text>
+<rect x="121.9" y="528.5" width="23.9" height="16.5" fill="#D9822B" rx="2"/>
+<text x="133.9" y="522.5" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">187</text>
+<text x="133.9" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 133.9 565.0)">0k</text>
+<rect x="153.9" y="528.0" width="23.9" height="17.0" fill="#D9822B" rx="2"/>
+<text x="165.8" y="522.0" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">193</text>
+<text x="165.8" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 165.8 565.0)">0k</text>
+<rect x="185.8" y="522.4" width="23.9" height="22.6" fill="#D9822B" rx="2"/>
+<text x="197.8" y="516.4" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">257</text>
+<text x="197.8" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 197.8 565.0)">0k</text>
+<rect x="217.7" y="516.0" width="23.9" height="29.0" fill="#D9822B" rx="2"/>
+<text x="229.7" y="510.0" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">329</text>
+<text x="229.7" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 229.7 565.0)">0k</text>
+<rect x="249.7" y="512.5" width="23.9" height="32.5" fill="#D9822B" rx="2"/>
+<text x="261.6" y="506.5" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">369</text>
+<text x="261.6" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 261.6 565.0)">0k</text>
+<rect x="281.6" y="506.1" width="23.9" height="38.9" fill="#D9822B" rx="2"/>
+<text x="293.6" y="500.1" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">442</text>
+<text x="293.6" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 293.6 565.0)">0k</text>
+<rect x="313.5" y="502.5" width="23.9" height="42.5" fill="#D9822B" rx="2"/>
+<text x="325.5" y="496.5" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">483</text>
+<text x="325.5" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 325.5 565.0)">0k</text>
+<rect x="345.5" y="493.7" width="23.9" height="51.3" fill="#D9822B" rx="2"/>
+<text x="357.4" y="487.7" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">583</text>
+<text x="357.4" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 357.4 565.0)">0k</text>
+<rect x="377.4" y="483.4" width="23.9" height="61.6" fill="#D9822B" rx="2"/>
+<text x="389.4" y="477.4" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">700</text>
+<text x="389.4" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 389.4 565.0)">0k</text>
+<rect x="409.3" y="470.7" width="23.9" height="74.3" fill="#D9822B" rx="2"/>
+<text x="421.3" y="464.7" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">844</text>
+<text x="421.3" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 421.3 565.0)">0k</text>
+<rect x="441.3" y="463.8" width="23.9" height="81.2" fill="#D9822B" rx="2"/>
+<text x="453.2" y="457.8" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">923</text>
+<text x="453.2" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 453.2 565.0)">1k</text>
+<rect x="473.2" y="455.6" width="23.9" height="89.4" fill="#D9822B" rx="2"/>
+<text x="485.2" y="449.6" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">1,016</text>
+<text x="485.2" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 485.2 565.0)">1k</text>
+<rect x="505.1" y="440.4" width="23.9" height="104.6" fill="#D9822B" rx="2"/>
+<text x="517.1" y="434.4" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">1,189</text>
+<text x="517.1" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 517.1 565.0)">1k</text>
+<rect x="537.1" y="421.4" width="23.9" height="123.6" fill="#D9822B" rx="2"/>
+<text x="549.0" y="415.4" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">1,405</text>
+<text x="549.0" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 549.0 565.0)">1k</text>
+<rect x="569.0" y="406.1" width="23.9" height="138.9" fill="#D9822B" rx="2"/>
+<text x="581.0" y="400.1" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">1,578</text>
+<text x="581.0" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 581.0 565.0)">1k</text>
+<rect x="600.9" y="391.1" width="23.9" height="153.9" fill="#D9822B" rx="2"/>
+<text x="612.9" y="385.1" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">1,749</text>
+<text x="612.9" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 612.9 565.0)">1k</text>
+<rect x="632.9" y="364.3" width="23.9" height="180.7" fill="#D9822B" rx="2"/>
+<text x="644.8" y="358.3" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">2,053</text>
+<text x="644.8" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 644.8 565.0)">1k</text>
+<rect x="664.8" y="340.8" width="23.9" height="204.2" fill="#D9822B" rx="2"/>
+<text x="676.8" y="334.8" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">2,320</text>
+<text x="676.8" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 676.8 565.0)">1k</text>
+<rect x="696.7" y="316.3" width="23.9" height="228.7" fill="#D9822B" rx="2"/>
+<text x="708.7" y="310.3" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">2,599</text>
+<text x="708.7" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 708.7 565.0)">1k</text>
+<rect x="728.7" y="298.1" width="23.9" height="246.9" fill="#D9822B" rx="2"/>
+<text x="740.6" y="292.1" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">2,806</text>
+<text x="740.6" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 740.6 565.0)">1k</text>
+<rect x="760.6" y="267.8" width="23.9" height="277.2" fill="#D9822B" rx="2"/>
+<text x="772.6" y="261.8" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">3,150</text>
+<text x="772.6" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 772.6 565.0)">1k</text>
+<rect x="792.5" y="247.4" width="23.9" height="297.6" fill="#D9822B" rx="2"/>
+<text x="804.5" y="241.4" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">3,382</text>
+<text x="804.5" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 804.5 565.0)">1k</text>
+<rect x="824.5" y="241.5" width="23.9" height="303.5" fill="#D9822B" rx="2"/>
+<text x="836.4" y="235.5" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">3,449</text>
+<text x="836.4" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 836.4 565.0)">1k</text>
+<rect x="856.4" y="222.7" width="23.9" height="322.3" fill="#D9822B" rx="2"/>
+<text x="868.4" y="216.7" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">3,662</text>
+<text x="868.4" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 868.4 565.0)">1k</text>
+<rect x="888.3" y="219.2" width="23.9" height="325.8" fill="#D9822B" rx="2"/>
+<text x="900.3" y="213.2" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">3,702</text>
+<text x="900.3" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 900.3 565.0)">1k</text>
+<rect x="920.3" y="238.8" width="23.9" height="306.2" fill="#D9822B" rx="2"/>
+<text x="932.2" y="232.8" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">3,480</text>
+<text x="932.2" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 932.2 565.0)">1k</text>
+<rect x="952.2" y="281.7" width="23.9" height="263.3" fill="#D9822B" rx="2"/>
+<text x="964.2" y="275.7" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">2,992</text>
+<text x="964.2" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 964.2 565.0)">1k</text>
+<rect x="984.1" y="347.0" width="23.9" height="198.0" fill="#D9822B" rx="2"/>
+<text x="996.1" y="341.0" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">2,250</text>
+<text x="996.1" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 996.1 565.0)">1k</text>
+<rect x="1016.1" y="465.4" width="23.9" height="79.6" fill="#D9822B" rx="2"/>
+<text x="1028.0" y="459.4" font-size="10" fill="#374151" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400">905</text>
+<text x="1028.0" y="565.0" font-size="10" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="400" transform="rotate(-65.0 1028.0 565.0)">1k</text>
+<text x="36.0" y="628.0" font-size="11" fill="#6B7280" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">Phase 5 Python EDA | Generated from CSV source data</text>
+</svg>
